@@ -36,8 +36,8 @@ using HTML, CSS, and Bootstrap while applying practical frontend development ski
 <h3> Author</h3>
 <p>
 <strong>Muhammad Mustafa Mehtab</strong> – Frontend Developer<br>
-GitHub: <a href="https://github.com/MuhammadMustafaMehtab" target="_blank"></a><br>
-LinkedIn: <a href="https://www.linkedin.com/in/mustafamehtab/" target="_blank"></a>
+GitHub: <a href="https://github.com/MuhammadMustafaMehtab" target="_blank">https://github.com/MuhammadMustafaMehtab</a><br>
+LinkedIn: <a href="https://www.linkedin.com/in/mustafamehtab/" target="_blank">https://www.linkedin.com/in/mustafamehtab/</a>
 </p>
 
 <p>Currently open to frontend internships, junior developer roles, and freelance projects. Feel free to connect for collaboration.</p>
