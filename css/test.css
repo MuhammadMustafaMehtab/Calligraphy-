@@ -1,0 +1,14 @@
+.custom-card img{
+    height: 415px;
+    border: 1px solid;
+    box-shadow: 0 4px 8px rgba(0,0,0, 1);
+    translate: 0.5s;
+}
+.custom-card img:hover{
+    transform: translateY(4px);
+}
+.custom-card .c-button{
+    color: #f7f5f0;
+    border: 2px solid #c9a24d;
+    background-color: #C9A24D;
+}

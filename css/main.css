@@ -1,0 +1,21 @@
+/* Base font – poori website */
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Paragraphs & normal text */
+p, li, span, a, input, textarea, button {
+  font-family: "Poppins", sans-serif;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Playfair Display", serif;
+}
+
+/* Calligraphy / logo / decorative text */
+.calligraphy {
+  font-family: "Great Vibes", cursive;
+}

@@ -1,0 +1,13 @@
+*{
+   display: flex;
+}
+.images img{
+    width: 415px;
+    height: 415px;
+    padding: 10px;
+    margin: 20px;
+}
+.text{
+    flex-direction: column;
+    margin: 50px;
+}

@@ -1,0 +1,24 @@
+body{
+  font-family: "Poppins", sans-serif;
+}
+.custom-navbar {
+  background-color: #F7F5F0;
+  padding-top: 6px;
+  padding-bottom: 6px;
+}
+.c-navbar2 img {
+  height: 60px;
+  width: auto;
+}
+.navbar-nav .nav-link {
+  padding-top: 6px;
+  padding-bottom: 6px;
+  font-weight: 500;
+  font-size: 17px;
+}
+.c-link a{
+  font-family: "Poppins", sans-serif;
+}
+.c-link:hover {
+  color: #C9A24D;
+}

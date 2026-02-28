@@ -1,0 +1,66 @@
+.custom-footer{
+    background-color: black;
+    /* padding-left: 30px; */
+    /* height: 350px; */
+    margin-top: 10px;
+    font-family: "Poppins", sans-serif;
+}
+.c-logo img{
+    height: 200px;
+
+}
+.c-logo p{
+    color: #f7f5f0;
+    margin-top: -50px;
+}
+.c-logo{
+    /* padding-top: 0; */
+    /* padding-bottom: 0px; */
+    margin-top: -45px;
+    padding-left: 30px;
+}
+.custom-side2{
+    color: #f7f5f0;
+    margin-top: 10px;
+    padding-left: 70px;
+}
+.custom-side2 ul li a{
+    color: #f7f5f0;
+    text-decoration: none;
+}
+.custom-menu:hover{
+    color: #c9a24d;
+}
+
+.custom-side3{
+    color: #f7f5f0;
+    margin-top: 10px;
+    padding-left: 70px;
+}
+.custom-side3 ul li a{
+    color: #f7f5f0;
+    text-decoration: none;
+}
+/* .nav-link:hover{
+    color: #c9a24d;
+} */
+.custom-side4{
+    color: #f7f5f0;
+    padding-left: 60px;
+    margin-top: 10px;
+}
+.custom-side4 .icon{
+    padding-left: 10px;
+    font-size: large;
+    font-weight: normal;
+    color: #f7f5f0;
+}
+.icon:hover{
+    color: #c9a24d;
+}
+.copyright{
+    color: #f7f5f0;
+    /* align-items: center; */
+    /* text-align: center; */
+    justify-content: center;
+}
